@@ -60,7 +60,7 @@
 | [**volzez.github.io**](https://github.com/Volzez/volzez.github.io) | — | — | 129d ago |
 | [**system-monitor**](https://github.com/Volzez/system-monitor) ⭐1 | system monitor: CPU, RAM and GPU | `Python` | 229d ago |
 | [**Inkwell**](https://github.com/Volzez/Inkwell) | Inkwell is a minimalist, distraction-free note-taking app for Windows. Designed for speed and simplicity, it gives you a clean space to type, store, and organize your thoughts instantly. | — | 289d ago |
-| [**streamlit-demo2**](https://github.com/Volzez/streamlit-demo2) | — | `Python` | 296d ago |
+| [**streamlit-demo2**](https://github.com/Volzez/streamlit-demo2) | — | `Python` | 297d ago |
 <!--END_SECTION:recent-->
 
 ---
@@ -81,4 +81,4 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Volzez&layout=compact&theme=radical&hide_border=true" height="150" alt="top langs" />
 </p>
 
-<sub>🤖 Sections above are regenerated automatically by GitHub Actions. Last scan: <!--START_SECTION:updated-->2026-11-30 05:12 UTC<!--END_SECTION:updated--></sub>
+<sub>🤖 Sections above are regenerated automatically by GitHub Actions. Last scan: <!--START_SECTION:updated-->2026-11-30 17:49 UTC<!--END_SECTION:updated--></sub>
