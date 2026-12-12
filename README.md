@@ -55,12 +55,12 @@
 <!--START_SECTION:recent-->
 | Repo | What it is | Lang | Updated |
 |:--|:--|:--|:--|
-| [**cpp-programs**](https://github.com/Volzez/cpp-programs) | Practice programs and lab exercises in C++ | `C++` | 16d ago |
-| [**http-server-cpp**](https://github.com/Volzez/http-server-cpp) ⭐2 | A simple HTTP server built from scratch in C++ using TCP/IP sockets. Unix-based systems only (Linux & macOS). | `C++` | 136d ago |
-| [**volzez.github.io**](https://github.com/Volzez/volzez.github.io) | — | — | 140d ago |
-| [**system-monitor**](https://github.com/Volzez/system-monitor) ⭐1 | system monitor: CPU, RAM and GPU | `Python` | 240d ago |
-| [**Inkwell**](https://github.com/Volzez/Inkwell) | Inkwell is a minimalist, distraction-free note-taking app for Windows. Designed for speed and simplicity, it gives you a clean space to type, store, and organize your thoughts instantly. | — | 300d ago |
-| [**streamlit-demo2**](https://github.com/Volzez/streamlit-demo2) | — | `Python` | 307d ago |
+| [**cpp-programs**](https://github.com/Volzez/cpp-programs) | Practice programs and lab exercises in C++ | `C++` | 17d ago |
+| [**http-server-cpp**](https://github.com/Volzez/http-server-cpp) ⭐2 | A simple HTTP server built from scratch in C++ using TCP/IP sockets. Unix-based systems only (Linux & macOS). | `C++` | 137d ago |
+| [**volzez.github.io**](https://github.com/Volzez/volzez.github.io) | — | — | 141d ago |
+| [**system-monitor**](https://github.com/Volzez/system-monitor) ⭐1 | system monitor: CPU, RAM and GPU | `Python` | 241d ago |
+| [**Inkwell**](https://github.com/Volzez/Inkwell) | Inkwell is a minimalist, distraction-free note-taking app for Windows. Designed for speed and simplicity, it gives you a clean space to type, store, and organize your thoughts instantly. | — | 301d ago |
+| [**streamlit-demo2**](https://github.com/Volzez/streamlit-demo2) | — | `Python` | 308d ago |
 <!--END_SECTION:recent-->
 
 ---
@@ -81,4 +81,4 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Volzez&layout=compact&theme=radical&hide_border=true" height="150" alt="top langs" />
 </p>
 
-<sub>🤖 Sections above are regenerated automatically by GitHub Actions. Last scan: <!--START_SECTION:updated-->2026-12-11 08:44 UTC<!--END_SECTION:updated--></sub>
+<sub>🤖 Sections above are regenerated automatically by GitHub Actions. Last scan: <!--START_SECTION:updated-->2026-12-12 04:48 UTC<!--END_SECTION:updated--></sub>
