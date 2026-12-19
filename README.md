@@ -55,10 +55,10 @@
 <!--START_SECTION:recent-->
 | Repo | What it is | Lang | Updated |
 |:--|:--|:--|:--|
-| [**cmatrix-docker**](https://github.com/Volzez/cmatrix-docker) | matrix visual running in terminal... | `Dockerfile` | 18h ago |
-| [**cpp-programs**](https://github.com/Volzez/cpp-programs) | Practice programs and lab exercises in C++ | `C++` | 24d ago |
+| [**cmatrix-docker**](https://github.com/Volzez/cmatrix-docker) | matrix visual running in terminal... | `Dockerfile` | 22h ago |
+| [**cpp-programs**](https://github.com/Volzez/cpp-programs) | Practice programs and lab exercises in C++ | `C++` | 25d ago |
 | [**http-server-cpp**](https://github.com/Volzez/http-server-cpp) ⭐2 | A simple HTTP server built from scratch in C++ using TCP/IP sockets. Unix-based systems only (Linux & macOS). | `C++` | 144d ago |
-| [**volzez.github.io**](https://github.com/Volzez/volzez.github.io) | — | — | 148d ago |
+| [**volzez.github.io**](https://github.com/Volzez/volzez.github.io) | — | — | 149d ago |
 | [**system-monitor**](https://github.com/Volzez/system-monitor) ⭐1 | system monitor: CPU, RAM and GPU | `Python` | 248d ago |
 | [**Inkwell**](https://github.com/Volzez/Inkwell) | Inkwell is a minimalist, distraction-free note-taking app for Windows. Designed for speed and simplicity, it gives you a clean space to type, store, and organize your thoughts instantly. | — | 308d ago |
 <!--END_SECTION:recent-->
@@ -81,4 +81,4 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Volzez&layout=compact&theme=radical&hide_border=true" height="150" alt="top langs" />
 </p>
 
-<sub>🤖 Sections above are regenerated automatically by GitHub Actions. Last scan: <!--START_SECTION:updated-->2026-12-19 16:16 UTC<!--END_SECTION:updated--></sub>
+<sub>🤖 Sections above are regenerated automatically by GitHub Actions. Last scan: <!--START_SECTION:updated-->2026-12-19 20:43 UTC<!--END_SECTION:updated--></sub>
